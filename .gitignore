@@ -1,0 +1,34 @@
+# Secrets & environment
+.env
+*.env
+!.env.example
+
+# Local IDE / preview tooling
+.claude/
+.vscode/
+.idea/
+
+# Dependencies & builds
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+*.db
+*.tsbuildinfo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local planning scratchpad (excluded from GitHub repo)
+IMPLEMENTATION_PROMPTS/
+PRODUCT_SPEC.md
+SYSTEM_ARCHITECTURE.md
+TECH_STACK.md
+DATABASE_SCHEMA.md
+AGENT_TOOLS.md
+DEVELOPMENT_ROADMAP.md
